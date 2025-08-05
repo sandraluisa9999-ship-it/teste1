@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}MVP Negócios{% endblock %}</title>
+</head>
+<body>
+    <h1>MVP Negócios</h1>
+    <nav>
+        <a href="/">Dashboard</a> |
+        <a href="/vendas">Vendas</a> |
+        <a href="/despesas">Despesas</a> |
+        <a href="/clientes">Clientes</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+</html>
